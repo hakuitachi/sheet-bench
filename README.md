@@ -1,10 +1,24 @@
 # Sheet Bench
 
-View Excel `.xlsx` and `.xlsm` workbooks inside IntelliJ-based IDEs. The free core is the viewer. Pro adds editing, save, and workbook comparison.
+**View Excel `.xlsx` and `.xlsm` workbooks inside IntelliJ-based IDEs.** The free core is the viewer, with frozen headers, formats, and search. Pro adds editing, verified save, and workbook comparison.
 
-![Sheet Bench showing an Excel worksheet with sheet tabs, formatted cells, and a frozen header row](assets/01-overview.png)
+[![Release](https://img.shields.io/github/v/release/hakuitachi/sheet-bench?label=release&color=2E7D57)](https://github.com/hakuitachi/sheet-bench/releases/latest)
+[![IDEs](https://img.shields.io/badge/IntelliJ%20IDEA%20%C2%B7%20PyCharm-2024.2%2B-1F4A36)](https://jetbrains-workbench.vercel.app/sheet-bench/)
+[![Pro](https://img.shields.io/badge/Pro-%2439%20one--time-F0C14A)](https://www.creem.io/payment/prod_570n34Bmhz1EHXQwPZteRT)
+
+![Sheet Bench demo: opening an xlsx with a frozen header, searching and filtering rows, editing a cell, verified save, and a side-by-side workbook diff](assets/demo.gif)
+
+<p align="center">
+  <a href="https://github.com/hakuitachi/sheet-bench/releases/download/v0.2.0/sheetbench-0.2.0.zip"><b>⬇ Download Free Core (v0.2.0 ZIP)</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.creem.io/payment/prod_570n34Bmhz1EHXQwPZteRT"><b>★ Upgrade to Pro — $39 one-time</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://jetbrains-workbench.vercel.app/"><b>🌐 Official Website</b></a>
+</p>
 
 Sheet Bench works in IntelliJ IDEA, PyCharm, and other IntelliJ-based IDEs, version 2024.2 and newer. CSV and TSV files keep the editors they already use. Legacy `.xls` files are not supported.
+
+The demo is an illustration of the workflow. Viewing, frozen headers, and search and filter are in the free core. Inline editing, save, and workbook comparison are Pro features.
 
 ## Free core and Pro
 
@@ -28,7 +42,7 @@ Product page: [https://jetbrains-workbench.vercel.app/sheet-bench/](https://jetb
 
 ## Install Plugin from Disk
 
-1. Download `sheetbench-0.2.0.zip` from the [latest release](https://github.com/hakuitachi/sheet-bench/releases/latest). Do not unpack the zip.
+1. Download [`sheetbench-0.2.0.zip`](https://github.com/hakuitachi/sheet-bench/releases/download/v0.2.0/sheetbench-0.2.0.zip) from the [v0.2.0 release](https://github.com/hakuitachi/sheet-bench/releases/tag/v0.2.0). Do not unpack the zip.
 2. Open **Settings** (on macOS, **Preferences**) and go to **Plugins**.
 3. Click the gear icon, choose **Install Plugin from Disk…**, and select the zip.
 4. Restart the IDE when prompted.
@@ -39,6 +53,8 @@ Activate Pro under **Settings → Tools → Sheet Bench**. Compare is also on **
 
 ## Preview
 
+![Sheet Bench showing an Excel worksheet with sheet tabs, formatted cells, and a frozen header row](assets/01-overview.png)
+
 ![Sheet Bench editing a worksheet and comparing it with another workbook](assets/02-edit-and-compare.png)
 
 Editing and comparison in this preview are Pro features.
@@ -47,6 +63,7 @@ Workbook files stay in the IDE. There is no telemetry. In 0.2.0, the only networ
 
 ## Also
 
-- [Worktree Workbench](https://jetbrains-workbench.vercel.app/worktree-workbench/) — git worktrees in one tool window.
+- [Worktree Workbench](https://github.com/hakuitachi/worktree-workbench) — git worktrees in one tool window. [Product page](https://jetbrains-workbench.vercel.app/worktree-workbench/).
+- [Official Website](https://jetbrains-workbench.vercel.app/)
 - [LabBench Index](https://labbench-index.vercel.app)
 - [Draft & Ledger](https://draftledger.store)
