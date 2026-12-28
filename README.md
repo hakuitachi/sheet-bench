@@ -1,3 +1,5 @@
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 # Sheet Bench
 
 **View Excel `.xlsx` and `.xlsm` workbooks inside IntelliJ-based IDEs.** The free core is the viewer, with frozen headers, formats, and search. Pro adds editing, verified save, and workbook comparison.
