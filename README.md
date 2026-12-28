@@ -9,7 +9,7 @@
 ![Sheet Bench demo: opening an xlsx with a frozen header, searching and filtering rows, editing a cell, verified save, and a side-by-side workbook diff](assets/demo.gif)
 
 <p align="center">
-  <a href="https://github.com/hakuitachi/sheet-bench/releases/download/v0.2.0/sheetbench-0.2.0.zip"><b>⬇ Download Free Core (v0.2.0 ZIP)</b></a>
+  <a href="https://github.com/hakuitachi/sheet-bench/releases/download/v0.2.1/sheetbench-0.2.1.zip"><b>⬇ Download Free Core (v0.2.1 ZIP)</b></a>
   &nbsp;·&nbsp;
   <a href="https://www.creem.io/payment/prod_570n34Bmhz1EHXQwPZteRT"><b>★ Upgrade to Pro — $39 one-time</b></a>
   &nbsp;·&nbsp;
@@ -42,7 +42,7 @@ Product page: [https://jetbrains-workbench.vercel.app/sheet-bench/](https://jetb
 
 ## Install Plugin from Disk
 
-1. Download [`sheetbench-0.2.0.zip`](https://github.com/hakuitachi/sheet-bench/releases/download/v0.2.0/sheetbench-0.2.0.zip) from the [v0.2.0 release](https://github.com/hakuitachi/sheet-bench/releases/tag/v0.2.0). Do not unpack the zip.
+1. Download [`sheetbench-0.2.1.zip`](https://github.com/hakuitachi/sheet-bench/releases/download/v0.2.1/sheetbench-0.2.1.zip) from the [v0.2.1 release](https://github.com/hakuitachi/sheet-bench/releases/tag/v0.2.1). Do not unpack the zip.
 2. Open **Settings** (on macOS, **Preferences**) and go to **Plugins**.
 3. Click the gear icon, choose **Install Plugin from Disk…**, and select the zip.
 4. Restart the IDE when prompted.
@@ -50,6 +50,17 @@ Product page: [https://jetbrains-workbench.vercel.app/sheet-bench/](https://jetb
 Path: Settings → Plugins → Gear → Install Plugin from Disk.
 
 Activate Pro under **Settings → Tools → Sheet Bench**. Compare is also on **Tools → Compare Excel Workbooks…** when Pro is active.
+
+## Install from the custom plugin repository
+
+If you want the IDE to offer installs and updates, add the custom plugin repository yourself:
+
+1. Open **Settings** (on macOS, **Preferences**) and go to **Plugins**.
+2. Click the gear icon and choose **Manage Plugin Repositories…**.
+3. Click **+**, add `https://jetbrains-workbench.vercel.app/updatePlugins.xml`, and confirm.
+4. On the **Marketplace** tab, search for Sheet Bench and install or update it. Restart the IDE when prompted.
+
+Path: Settings → Plugins → Gear → Manage Plugin Repositories. The plugin does not add this repository for you.
 
 ## Preview
 
@@ -59,7 +70,7 @@ Activate Pro under **Settings → Tools → Sheet Bench**. Compare is also on **
 
 Editing and comparison in this preview are Pro features.
 
-Workbook files stay in the IDE. There is no telemetry. In 0.2.0, the only network calls are Pro license activation, validation, and deactivation against `https://api.creem.io/v1/client/licenses/`. The license key is stored in the IntelliJ PasswordSafe. See the [privacy page](https://jetbrains-workbench.vercel.app/privacy/).
+Workbook files stay in the IDE. There is no telemetry. The plugin itself makes network calls only for Pro license activation, validation, and deactivation against `https://api.creem.io/v1/client/licenses/`. The license key is stored in the IntelliJ PasswordSafe. The plugin does not check for updates and does not change IDE plugin-repository settings. If you add the custom plugin repository yourself, the IDE, not the plugin, requests `https://jetbrains-workbench.vercel.app/updatePlugins.xml` and may download the plugin zip from GitHub Releases. See the [privacy page](https://jetbrains-workbench.vercel.app/privacy/).
 
 ## Also
 
