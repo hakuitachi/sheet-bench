@@ -2,21 +2,18 @@
 
 # Sheet Bench
 
-**View Excel `.xlsx` and `.xlsm` workbooks inside IntelliJ-based IDEs.** The free core is the viewer, with frozen headers, formats, and search. Pro adds editing, verified save, and workbook comparison.
+**View, edit, and compare Excel `.xlsx` and `.xlsm` workbooks in IntelliJ IDEA, PyCharm, and other IntelliJ-based IDEs (2024.2+).** Start with the free viewer; upgrade only if you need editing or comparison.
+
+1. **Install the free core:** [Download the v0.2.1 ZIP](https://github.com/hakuitachi/sheet-bench/releases/download/v0.2.1/sheetbench-0.2.1.zip), then open **Settings → Plugins → gear icon → Install Plugin from Disk…**, select the ZIP without unpacking it, and restart if prompted. Open an Excel file in the IDE. [Custom repository install →](#install-from-the-custom-plugin-repository)
+2. **Upgrade to Pro:** [Buy Sheet Bench Pro — $39 one-time](https://www.creem.io/payment/prod_570n34Bmhz1EHXQwPZteRT) to edit values and formulas, save changes, and compare two workbooks cell by cell. No subscription. Activate your key under **Settings → Tools → Sheet Bench**.
+
+[Product page](https://jetbrains-workbench.vercel.app/sheet-bench/) · [Free core and Pro comparison](#free-core-and-pro)
 
 [![Release](https://img.shields.io/github/v/release/hakuitachi/sheet-bench?label=release&color=2E7D57)](https://github.com/hakuitachi/sheet-bench/releases/latest)
 [![IDEs](https://img.shields.io/badge/IntelliJ%20IDEA%20%C2%B7%20PyCharm-2024.2%2B-1F4A36)](https://jetbrains-workbench.vercel.app/sheet-bench/)
 [![Pro](https://img.shields.io/badge/Pro-%2439%20one--time-F0C14A)](https://www.creem.io/payment/prod_570n34Bmhz1EHXQwPZteRT)
 
 ![Sheet Bench demo: opening an xlsx with a frozen header, searching and filtering rows, editing a cell, verified save, and a side-by-side workbook diff](assets/demo.gif)
-
-<p align="center">
-  <a href="https://github.com/hakuitachi/sheet-bench/releases/download/v0.2.1/sheetbench-0.2.1.zip"><b>⬇ Download Free Core (v0.2.1 ZIP)</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.creem.io/payment/prod_570n34Bmhz1EHXQwPZteRT"><b>★ Upgrade to Pro — $39 one-time</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://jetbrains-workbench.vercel.app/"><b>🌐 Official Website</b></a>
-</p>
 
 Sheet Bench works in IntelliJ IDEA, PyCharm, and other IntelliJ-based IDEs, version 2024.2 and newer. CSV and TSV files keep the editors they already use. Legacy `.xls` files are not supported.
 

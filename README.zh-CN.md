@@ -2,11 +2,16 @@
 
 # Sheet Bench
 
-**在 IntelliJ 平台 IDE 里查看 Excel `.xlsx` 和 `.xlsm` 工作簿。** 免费核心是查看器，支持冻结表头、格式显示和搜索。Pro 增加编辑、保存和工作簿比较。
+**在 IntelliJ IDEA、PyCharm 和其他 IntelliJ 平台 IDE（2024.2+）里查看、编辑和比较 Excel `.xlsx` 和 `.xlsm` 工作簿。** 先用免费查看器，需要编辑或比较时再升级。
 
-披露：本插件由作者发布。
+1. **免费安装：** [下载 v0.2.1 ZIP](https://github.com/hakuitachi/sheet-bench/releases/download/v0.2.1/sheetbench-0.2.1.zip)，打开 **Settings → Plugins → 齿轮图标 → Install Plugin from Disk…**，选中 zip（不要解压），按提示重启 IDE，然后在 IDE 中打开 Excel 文件。[通过自定义插件仓库安装 →](#通过自定义插件仓库安装)
+2. **升级 Pro：** [购买 Sheet Bench Pro，一次性 $39](https://www.creem.io/payment/prod_570n34Bmhz1EHXQwPZteRT)，即可编辑值和公式、保存修改，以及逐单元格比较两个工作簿。不是订阅。在 **Settings → Tools → Sheet Bench** 激活许可证。
+
+[产品页](https://jetbrains-workbench.vercel.app/sheet-bench/) · [免费核心和 Pro 对比](#免费核心和-pro)
 
 [![Release](https://img.shields.io/github/v/release/hakuitachi/sheet-bench?label=release&color=2E7D57)](https://github.com/hakuitachi/sheet-bench/releases/latest)
+
+披露：本插件由作者发布。
 
 ![Sheet Bench 流程示意：打开 xlsx、搜索筛选、编辑单元格、保存和比较工作簿](assets/demo.gif)
 
